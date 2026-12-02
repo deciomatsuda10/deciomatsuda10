@@ -12,7 +12,7 @@ Acredito no poder dos jogos analógicos para conectar pessoas e gerar valor. Meu
 
 ### 🛠️ O que estou projetando
 * ♟️ **[Um negócio onde eu leve jogos de tabuleiro moderno para quem faz uma reunião de jogos]:**
-* 🌿 **[Joga Comigo! ]:** [Breve descrição sobre a marca, loja ou ferramenta que está criando].
+* 🌿 **[Joga Comigo! ]:** [Uma empresa que visa criar estrutura de um dia de jogos que pode ser levada para qualquer lugar].
 
 ### 🤝 Vamos conversar?
 Estou sempre aberto a trocar ideias sobre empreendedorismo, parcerias no mercado de jogos ou feedback de protótipos.
